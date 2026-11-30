@@ -29,3 +29,4 @@ FRONT/BACKEND :-
 PLUGINS :-
 
 [![Contributor](https://img.shields.io/badge/1st%20PR%20MERGED-PLUGIN--NEO4J-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
+[![Contributor](https://img.shields.io/badge/1st%20PR%20MERGED-PLUGIN--DEBEZIUM-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
